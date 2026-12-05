@@ -1,5 +1,8 @@
 # Aryan Kapur — Personal Portfolio
 
+https://akapur11.github.io/portfolio/
+
+
 A responsive, accessible portfolio website based on Aryan's updated 2026 resume. The project is **static and dependency-free**: no build step, no npm install, and no API keys.
 
 ## What's inside
